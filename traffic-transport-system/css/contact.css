@@ -1,0 +1,160 @@
+/* ================================================
+   CONTACT PAGE CSS
+   ================================================ */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Contact Form Card */
+.contact-form-card {
+    background: #fff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+.contact-form-header {
+    background: var(--primary);
+    padding: 1.3rem 1.8rem;
+    color: #fff;
+}
+.contact-form-header h3 { color: #fff; font-size: 1.1rem; }
+.contact-form-header p  { color: rgba(255,255,255,0.7); font-size: 0.83rem; margin-top: 0.2rem; }
+.contact-form-body {
+    padding: 1.8rem;
+}
+
+/* Feedback section */
+.feedback-card {
+    background: #fff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-top: 2rem;
+}
+.feedback-card-header {
+    background: linear-gradient(135deg, var(--primary-light) 0%, #2980b9 100%);
+    padding: 1.3rem 1.8rem;
+    color: #fff;
+}
+.feedback-card-header h3 { color: #fff; font-size: 1.1rem; }
+.feedback-card-body {
+    padding: 1.8rem;
+}
+
+/* Rating stars (CSS only) */
+.rating-group {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+}
+.rating-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+}
+.rating-label input[type="radio"] { display: none; }
+.rating-star {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    transition: var(--transition);
+    background: #f8f9fa;
+}
+.rating-label input[type="radio"]:checked + .rating-star,
+.rating-label:hover .rating-star {
+    background: var(--accent);
+    border-color: var(--accent);
+    transform: scale(1.12);
+}
+.rating-text {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* Info sidebar */
+.contact-info-card {
+    background: var(--primary);
+    border-radius: var(--radius-md);
+    padding: 1.8rem;
+    color: #fff;
+}
+.contact-info-card h3 { color: #fff; margin-bottom: 1.3rem; font-size: 1.05rem; }
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.contact-info-item:last-of-type { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.contact-icon-wrap {
+    width: 42px; height: 42px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+.contact-detail strong {
+    display: block;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+.contact-detail span {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+/* Office hours */
+.office-hours {
+    background: rgba(255,255,255,0.08);
+    border-radius: var(--radius-sm);
+    padding: 1rem;
+    margin-top: 1.3rem;
+}
+.office-hours h5 { color: var(--accent); font-size: 0.82rem; margin-bottom: 0.6rem; }
+.office-hours-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.75);
+}
+.office-hours-row:last-child { border-bottom: none; }
+.office-hours-row strong { color: #fff; }
+
+/* Success/error message styles */
+.form-message {
+    padding: 1rem 1.3rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 1.2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-left: 4px solid;
+}
+.form-message.success { background: #eafaf1; color: #1e8449; border-color: var(--success); }
+.form-message.error   { background: #fdedec; color: #c0392b; border-color: var(--danger); }
+
+@media (max-width: 900px) {
+    .contact-layout { grid-template-columns: 1fr; }
+}

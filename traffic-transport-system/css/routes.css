@@ -1,0 +1,157 @@
+/* ================================================
+   ROUTES PAGE CSS
+   ================================================ */
+
+.routes-filter-bar {
+    background: #fff;
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+.routes-filter-bar .form-group {
+    flex: 1;
+    min-width: 160px;
+    margin-bottom: 0;
+}
+
+.route-detail-card {
+    background: #fff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-bottom: 1.8rem;
+    transition: var(--transition);
+}
+.route-detail-card:hover {
+    box-shadow: var(--shadow-md);
+}
+.route-card-header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.route-card-header h3 { color: #fff; font-size: 1.05rem; }
+.route-card-header .route-badge {
+    background: var(--accent);
+    color: var(--primary-dark);
+    padding: 0.25rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.route-card-body {
+    padding: 1.5rem;
+}
+.route-endpoints {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    flex-wrap: wrap;
+}
+.endpoint {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.3rem;
+}
+.endpoint-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+}
+.endpoint-dot.start { background: var(--success); border-color: var(--success); }
+.endpoint-dot.end   { background: var(--danger);  border-color: var(--danger); }
+.endpoint-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+.endpoint-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+.route-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(to right, var(--success), var(--danger));
+    position: relative;
+    min-width: 40px;
+}
+.route-line::after {
+    content: '►';
+    position: absolute;
+    right: -6px;
+    top: -9px;
+    color: var(--danger);
+    font-size: 0.85rem;
+}
+
+.stops-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+}
+.stop-chip {
+    background: #f0f4f8;
+    border: 1px solid var(--border);
+    color: var(--text-body);
+    font-size: 0.78rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+.stop-chip:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.route-info-meta {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    margin-top: 1rem;
+}
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+.meta-item .meta-icon { font-size: 1rem; }
+.meta-item strong { color: var(--text-dark); }
+
+/* Route number display */
+.big-route-no {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--primary);
+    line-height: 1;
+}
+
+@media (max-width: 600px) {
+    .routes-filter-bar { flex-direction: column; }
+    .route-endpoints { justify-content: center; }
+}

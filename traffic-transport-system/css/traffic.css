@@ -1,0 +1,160 @@
+/* ================================================
+   TRAFFIC STATUS PAGE CSS
+   ================================================ */
+
+.traffic-legend {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: #fff;
+    border-radius: var(--radius-md);
+    padding: 1rem 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.legend-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    margin-right: 0.5rem;
+}
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.83rem;
+    color: var(--text-body);
+    font-weight: 500;
+}
+.legend-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+}
+
+/* Traffic area cards */
+.traffic-area-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.traffic-area-card {
+    background: #fff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: var(--transition);
+}
+.traffic-area-card:hover { box-shadow: var(--shadow-md); }
+
+.area-card-header {
+    padding: 1rem 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+.area-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+.area-icon { font-size: 1.2rem; }
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+.status-pill.clear  { background: #d5f5e3; color: #1e8449; }
+.status-pill.slow   { background: #fdebd0; color: #d35400; }
+.status-pill.heavy  { background: #fadbd8; color: #c0392b; }
+.status-pill.closed { background: #e8e8e8; color: #555; }
+
+.area-card-body {
+    padding: 1.2rem 1.3rem;
+}
+.area-route-list {
+    margin-top: 0.8rem;
+}
+.area-route-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.55rem 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 0.85rem;
+}
+.area-route-item:last-child { border-bottom: none; }
+.area-route-name { color: var(--text-body); font-weight: 500; }
+.area-route-time {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* Traffic Summary */
+.traffic-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+.summary-box {
+    background: #fff;
+    border-radius: var(--radius-md);
+    padding: 1.3rem;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+}
+.summary-box .big-num {
+    font-size: 2rem;
+    font-weight: 800;
+    display: block;
+    line-height: 1.1;
+}
+.summary-box .label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+    font-weight: 500;
+}
+.summary-box.green .big-num { color: var(--success); }
+.summary-box.orange .big-num { color: var(--warning); }
+.summary-box.red .big-num { color: var(--danger); }
+.summary-box.blue .big-num { color: var(--info); }
+
+/* Update timestamp */
+.update-bar {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: var(--radius-sm);
+    padding: 0.6rem 1.1rem;
+    font-size: 0.83rem;
+    color: #795548;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .traffic-area-grid { grid-template-columns: 1fr; }
+    .traffic-summary { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+    .traffic-summary { grid-template-columns: 1fr; }
+}
